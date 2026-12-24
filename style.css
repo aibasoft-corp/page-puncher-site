@@ -1,0 +1,13 @@
+@font-face { font-family: "Comic Relief"; src: url(ComicRelief-Bold.ttf); font-weight: 700; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px 48px; background: #ffd21f radial-gradient(#ffc400 28%, transparent 30%) 0 0 / 18px 18px;
+  color: #15131a; font: 17px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 680px; margin: 0 auto; background: #fff; border: 5px solid #15131a; box-shadow: 8px 9px 0 #15131a; padding: 24px; }
+h1, h2 { font-family: "Comic Relief", sans-serif; line-height: 1.2; }
+h1 { margin: 0 0 4px; font-size: 32px; }
+h2 { margin: 28px 0 6px; font-size: 21px; }
+header { display: flex; gap: 16px; align-items: center; }
+header img { width: 72px; border: 3px solid #15131a; border-radius: 16px; }
+nav { margin-top: 12px; }
+a { color: #1565c0; }
+hr { border: 0; border-top: 4px solid #15131a; margin: 36px 0 28px; }
